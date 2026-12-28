@@ -3,5 +3,5 @@
 aviary==0.9.10
 openmdao==3.36.0
 dymos==1.13.1
-fastmcp>=3.0.0
+fastmcp~=4.2.11
 pytest

@@ -25,7 +25,7 @@ pip install -r requirements.txt
 | aviary | 0.9.10 | NASA aircraft design/optimization |
 | openmdao | 3.36.0 | MDO framework — 3.41+ breaks aviary unit handling |
 | dymos | 1.13.1 | Trajectory optimization — 1.15+ breaks aviary unit handling |
-| fastmcp | >=3.0.0 | MCP server framework |
+| fastmcp | ~=4.2.11 | Organization-standard MCP server framework |
 | pytest | latest | Test runner |
 
 ### 2. Start the server
